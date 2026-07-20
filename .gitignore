@@ -1,0 +1,31 @@
+# 敏感配置（仓库内仅保留 .example 模板）
+config/secrets.env
+
+# Session 日志
+sessions/
+
+# 临时工作区
+workspaces/
+
+# Patches
+patches/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+server.log

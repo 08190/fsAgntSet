@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "name": "Ethan",
+      "feishu_user_id": "ou_a249e322b72a3c0f843d0bd3fe89f30a",
+      "enabled": true
+    }
+  ],
+  "allowed_chats": []
+}

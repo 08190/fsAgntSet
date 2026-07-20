@@ -1,0 +1,10 @@
+# Session 日志
+sessions/
+
+# 临时工作区
+workspaces/
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,26 @@
+{
+  "effortLevel": "medium",
+  "theme": "dark-daltonized",
+  "includeCoAuthoredBy": false,
+  "permissions": {
+    "allow": [
+      "Bash(*)",
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "Agent(*)",
+      "TaskOutput(*)",
+      "TodoWrite",
+      "AskUserQuestion",
+      "CronCreate",
+      "CronDelete",
+      "NotebookEdit(*)",
+      "Skill(*)"
+    ],
+    "deny": []
+  }
+}
